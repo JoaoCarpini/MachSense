@@ -13,7 +13,7 @@ A divisão abaixo é só uma **sugestão** baseada nos commits. O grupo decide.
 |---|---|---|
 | Scrum Master | [NOME] | — |
 | Product Owner | [NOME] | — |
-| Backend (API + simulador) | Guilherme Somera | commit "Adicionando simulador de maquinas" (18/11); `api.py` e `simulador.py` assinados |
+| Backend (API + simulador) | **Guilherme Somera (confirmado)** | commit "Adicionando simulador de maquinas" (18/11); `api.py` e `simulador.py` assinados |
 | Backend web / Tech Lead | João Pedro Carpini | autor da maior parte dos commits (PHP, telas, integração) |
 | Frontend | [NOME] | — |
 | QA / Testes | [NOME] | — |
